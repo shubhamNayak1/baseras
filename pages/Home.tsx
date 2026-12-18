@@ -39,7 +39,7 @@ const Home: React.FC = () => {
       color: "teal",
       desc: "One connected platform for quality events, training and controlled documents. Manage deviations, CAPA and change control, keep training records current, and control SOPs with versioning and e-signatures.",
       features: ["Deviations, CAPA & Change Control", "Training Records (LMS)", "Document Control (DMS)", "Audit Trail & Reports"],
-      link: "https://qms.baserastech.com/"
+      link: "http://baseras-qms-frontend.s3-website.ap-south-1.amazonaws.com/"
     },
     {
       icon: BookOpenCheck,
